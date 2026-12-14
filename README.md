@@ -4,12 +4,15 @@
 
 기획, 디자인, 개발, 운영을 혼자 합니다. 지금까지 만든 프로젝트 35개 중 25개가 운영 중이에요.
 
+<img src="assets/ai-tokens.svg" width="100%" alt="AI 토큰 누적 약 560억: Claude Code 206억, Gemini 206억(추산), Codex 148억">
+
 <table>
   <tr>
     <td width="50%" valign="top">
       <a href="https://game-wiki.vividat.kr/dokkaebi"><img src="assets/dokkaebi.jpg" alt="도깨비의세계 도사백과 화면"></a>
       <br><b>도깨비의세계 도사백과</b>
       <br><sub>게임 클라이언트 자료를 직접 풀어 만든 비공식 백과. 아이템에서 몬스터, 지역, 임무까지 링크로 이어져요.</sub>
+      <br><sub><b>7주 · 커밋 271개</b></sub>
       <br><sub><a href="https://game-wiki.vividat.kr/dokkaebi">사이트</a> · <a href="https://mindjang.vividat.kr/projects/dokkaebi-wiki">케이스</a></sub>
     </td>
     <td width="50%" valign="top">
