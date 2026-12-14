@@ -1,33 +1,34 @@
-<a href="https://mindjang.vividat.kr">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
-    <img alt="준영 · Neo — 아이디어를 실서비스로 배포하는 개발자" src="assets/header-dark.svg" width="100%">
-  </picture>
-</a>
+### 안녕하세요, 준영(Neo)입니다
 
-<br>
+> 아이디어를 실서비스로 배포하는 11년 차 1인 개발자
 
-기획, 디자인, 개발, 운영을 혼자 합니다.
-아이디어와 기획은 직접 하고, 구현은 규칙을 세워 둔 AI와 함께해요.
+기획, 디자인, 개발, 운영을 혼자 합니다. 아이디어와 기획은 직접 하고, 구현은 규칙을 세워 둔 AI와 함께해요.
+지금까지 만든 프로젝트 35개 중 25개가 운영 중이에요.
 
-<br>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://game-wiki.vividat.kr/dokkaebi"><img src="assets/dokkaebi.jpg" alt="도깨비의세계 도사백과 화면"></a>
+      <br><b>도깨비의세계 도사백과</b>
+      <br><sub>게임 클라이언트 자료를 직접 풀어 만든 비공식 백과. 아이템에서 몬스터, 지역, 임무까지 링크로 이어져요.</sub>
+      <br><sub><a href="https://game-wiki.vividat.kr/dokkaebi">사이트</a> · <a href="https://mindjang.vividat.kr/projects/dokkaebi-wiki">케이스</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://daktool.vividat.kr"><img src="assets/daktool.jpg" alt="Daktool 화면"></a>
+      <br><b>Daktool</b>
+      <br><sub>가입 없이 바로 쓰는 유틸리티 45개. 텍스트, 개발, 이미지, 금융 계산까지.</sub>
+      <br><sub><a href="https://daktool.vividat.kr">사이트</a> · <a href="https://mindjang.vividat.kr/projects/daktool">케이스</a></sub>
+    </td>
+  </tr>
+</table>
 
-**`works`**
+**그 밖에**
 
-| | | |
-|:--|:--|--:|
-| **도깨비의세계 도사백과** | 비공식 한국어 게임 정보 백과 | [열기](https://game-wiki.vividat.kr/dokkaebi) · [케이스](https://mindjang.vividat.kr/projects/dokkaebi-wiki) |
-| **오버워치 위키** | WebGL2 스킨 뷰어가 있는 한국어 위키 | [열기](https://game-wiki.vividat.kr/overwatch) · [케이스](https://mindjang.vividat.kr/projects/overwatch-wiki) |
-| **Daktool** | 가입 없이 쓰는 도구 45개 | [열기](https://daktool.vividat.kr) · [케이스](https://mindjang.vividat.kr/projects/daktool) |
-| **쿠니 라운지** | 카톡 게임봇과 연동되는 도트 게임 라운지 | [열기](https://kooni-rounge.vercel.app) · [케이스](https://mindjang.vividat.kr/projects/kooni-rounge) |
-| **슬롯 디펜스** | 3×3 슬롯을 돌리는 도트 디펜스 | [열기](https://kooni-rounge.vercel.app/slot-defense) · [케이스](https://mindjang.vividat.kr/projects/slot-defense) |
-| **나답** | 가장 나다움을 찾는 서비스 | [열기](https://nadab.vividat.kr) · [케이스](https://mindjang.vividat.kr/projects/nadab) |
-| **포트** | 국내외 여행·관광 사업 지원 | [열기](https://pv-focus-travel.vercel.app) · [케이스](https://mindjang.vividat.kr/projects/focus-travel) |
+- [오버워치 위키](https://game-wiki.vividat.kr/overwatch) — WebGL2 스킨 뷰어가 있는 한국어 위키
+- [쿠니 라운지](https://kooni-rounge.vercel.app) — 카톡 게임봇과 연동되는 도트 게임 라운지 · [슬롯 디펜스](https://kooni-rounge.vercel.app/slot-defense)
+- [나답](https://nadab.vividat.kr) — 가장 나다움을 찾는 서비스
+- [포트](https://pv-focus-travel.vercel.app) — 국내외 여행·관광 사업 지원
 
-**`now`** &nbsp; SEC 공시 해설 파이프라인 — 미국 공시를 한국어 해설 초안으로 &nbsp;→&nbsp; [케이스](https://mindjang.vividat.kr/projects/wp-sec-disclosure)
+**요즘** &nbsp; 미국 SEC 공시를 한국어 해설 초안으로 바꾸는 파이프라인을 만들고 있어요. → [케이스](https://mindjang.vividat.kr/projects/wp-sec-disclosure)
 
-**`stack`** &nbsp; `Node.js` `Next.js` `NestJS` `Vue` `TypeScript` `Firebase` `Vercel`
-
-<br>
-
-<sub>대부분의 저장소는 비공개예요. 전체 프로젝트는 <a href="https://mindjang.vividat.kr">mindjang.vividat.kr</a>에, 연락은 <a href="mailto:mcd.jang@gmail.com">mcd.jang@gmail.com</a>으로.</sub>
+<sub>`Node.js` `Next.js` `NestJS` `Vue` `TypeScript` `Firebase` `Vercel` &nbsp;·&nbsp; 대부분의 저장소는 비공개예요. 전체 작업은 <a href="https://mindjang.vividat.kr">mindjang.vividat.kr</a>에서, 연락은 <a href="mailto:mcd.jang@gmail.com">mcd.jang@gmail.com</a>으로.</sub>
