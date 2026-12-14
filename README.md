@@ -4,7 +4,7 @@
 
 기획, 디자인, 개발, 운영을 혼자 합니다. 지금까지 만든 프로젝트 35개 중 25개가 운영 중이에요.
 
-<img src="assets/ai-tokens.svg" width="100%" alt="AI 토큰 누적 약 457억: Claude Code 206억, Codex 148억, Gemini 103억">
+<img src="assets/ai-tokens.svg?v=2" width="100%" alt="AI 토큰 누적 약 457억: Claude Code 206억, Codex 148억, Gemini 103억">
 
 <table>
   <tr>
